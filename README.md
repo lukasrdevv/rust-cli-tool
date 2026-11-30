@@ -2,20 +2,7 @@
 
 A calm, keyboard-first terminal AI helper. Ask questions, explain code, generate small snippets — with streaming replies, Markdown rendering, and OpenAI-compatible providers.
 
-```
-┌─ ask · gpt-4o-mini · api.openai.com · 1.2k tok ─┐
-│ You · how do I reverse a Vec in Rust?             │
-│                                                   │
-│ Assistant ·                                       │
-│ Use `.into_iter().rev().collect()`:               │
-│  ┌─ rust                                          │
-│  │ let v: Vec<_> = v.into_iter().rev().collect(); │
-│  └─                                               │
-├───────────────────────────────────────────────────┤
-│ Ask anything…                                     │
-│ Enter send · Shift+Enter newline · /help          │
-└───────────────────────────────────────────────────┘
-```
+![ask interactive TUI](assets/images/example.png)
 
 ## Install
 
